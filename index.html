@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>FixIt - Report a Community Issue</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header>
+    <h1>FixIt</h1>
+    <p>Report issues in your community</p>
+  </header>
+
+  <main>
+    <div class="card">
+      <h2>Report an Issue</h2>
+
+      <label>Upload a photo</label>
+      <input type="file" id="photo-input" accept="image/*" />
+      <img id="photo-preview" src="" alt="Preview" style="display:none;" />
+
+      <label>Describe the issue</label>
+      <textarea id="description" placeholder="e.g. Large pothole on main road near bus stop..."></textarea>
+
+      <label>Your location</label>
+      <button id="location-btn">Detect my location</button>
+      <p id="location-text">Location not detected yet</p>
+
+      <button id="submit-btn">Submit Issue</button>
+    </div>
+
+    <div class="card" id="ai-result" style="display:none;">
+      <h2>AI Analysis</h2>
+      <p id="ai-category"></p>
+      <p id="ai-priority"></p>
+      <p id="ai-summary"></p>
+    </div>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
